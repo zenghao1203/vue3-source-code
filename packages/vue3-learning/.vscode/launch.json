@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Vue3 源码调试",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true,
+      "sourceMapPathOverrides": {
+        "webpack://vue3-source/packages/*": "${workspaceFolder:vue3-learning}/../vue3-source/packages/*"
+      },
+      "preLaunchTask": "npm: dev"
+    }
+  ]
+}
